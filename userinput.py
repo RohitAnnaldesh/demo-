@@ -1,0 +1,3 @@
+username=input(print("enter the user name"))
+if (username == "rohit"):
+    print("autherized user")
