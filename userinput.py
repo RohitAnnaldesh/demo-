@@ -4,7 +4,7 @@ if (username == "rohit"):
 else:
     print("Invalid user")
 password = 12345678
-userPW=int(input(12345678))
+userPW=int(input(123456780))
 if (password == userPW ):
     print(True)
 else:
